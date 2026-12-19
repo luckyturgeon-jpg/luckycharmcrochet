@@ -196,3 +196,10 @@ footer h4{margin:0;font-family:"Baloo 2";color:var(--ink);font-size:1.05rem}
 .cta-card h2{font-size:1.35rem}
 .cta-card p{color:var(--muted);margin:6px 0}
 .related{max-width:1120px;margin:10px auto 0}
+
+.table-wrap{overflow-x:auto;margin:22px 0;border:2px solid var(--line);border-radius:18px}
+.compare-table{border-collapse:collapse;width:100%;min-width:560px;font-size:.98rem}
+.compare-table th,.compare-table td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.compare-table thead th{background:var(--surface);font-weight:800}
+.compare-table tbody th{font-weight:800;white-space:nowrap}
+.compare-table tbody tr:last-child th,.compare-table tbody tr:last-child td{border-bottom:none}
