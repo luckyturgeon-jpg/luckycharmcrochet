@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#eef3f7"/>
+<text x="600" y="62" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#26364a">Snow Owl — checkpoints (original diagram, not a photo)</text>
+<g><rect x="30" y="110" width="360" height="280" rx="24" fill="#f7f3ea" stroke="#26364a" stroke-width="3"/>
+<circle cx="210" cy="215" r="62" fill="#ffffff" stroke="#26364a" stroke-width="3"/>
+<circle cx="185" cy="202" r="13" fill="#222"/><circle cx="235" cy="202" r="13" fill="#222"/>
+<polygon points="198,222 222,222 210,242" fill="#e08a3c"/>
+<text x="210" y="315" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#26364a">1. BODY</text>
+<text x="210" y="350" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">54 sts max, 22 rnds</text>
+<text x="210" y="378" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">white, firm stuffing</text></g><g><rect x="420" y="110" width="360" height="280" rx="24" fill="#f7f3ea" stroke="#26364a" stroke-width="3"/>
+<circle cx="600" cy="215" r="62" fill="#ffffff" stroke="#26364a" stroke-width="3"/>
+<circle cx="575" cy="202" r="13" fill="#222"/><circle cx="625" cy="202" r="13" fill="#222"/>
+<polygon points="588,222 612,222 600,242" fill="#e08a3c"/>
+<text x="600" y="315" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#26364a">2. HEAD</text>
+<text x="600" y="350" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">48 sts max, 23 rnds</text>
+<text x="600" y="378" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">eyes 10 sts apart</text></g><g><rect x="810" y="110" width="360" height="280" rx="24" fill="#f7f3ea" stroke="#26364a" stroke-width="3"/>
+<circle cx="990" cy="215" r="62" fill="#f3e5c8" stroke="#26364a" stroke-width="3"/>
+<circle cx="965" cy="202" r="13" fill="#222"/><circle cx="1015" cy="202" r="13" fill="#222"/>
+<polygon points="978,222 1002,222 990,242" fill="#e08a3c"/>
+<text x="990" y="315" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#26364a">3. EYE DISCS + BEAK</text>
+<text x="990" y="350" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">cream discs 12 sts</text>
+<text x="990" y="378" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">orange beak cone</text></g><g><rect x="30" y="430" width="360" height="280" rx="24" fill="#f7f3ea" stroke="#26364a" stroke-width="3"/>
+<circle cx="210" cy="535" r="62" fill="#b9bec6" stroke="#26364a" stroke-width="3"/>
+<circle cx="185" cy="522" r="13" fill="#222"/><circle cx="235" cy="522" r="13" fill="#222"/>
+<polygon points="198,542 222,542 210,562" fill="#e08a3c"/>
+<text x="210" y="635" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#26364a">4. WINGS x2</text>
+<text x="210" y="670" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">18 sts, 17 rnds</text>
+<text x="210" y="698" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">speckled grey, sewn on</text></g><g><rect x="420" y="430" width="360" height="280" rx="24" fill="#f7f3ea" stroke="#26364a" stroke-width="3"/>
+<circle cx="600" cy="535" r="62" fill="#e08a3c" stroke="#26364a" stroke-width="3"/>
+<circle cx="575" cy="522" r="13" fill="#222"/><circle cx="625" cy="522" r="13" fill="#222"/>
+<polygon points="588,542 612,542 600,562" fill="#e08a3c"/>
+<text x="600" y="635" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#26364a">5. FEET + TAIL</text>
+<text x="600" y="670" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">orange feet 18 sts</text>
+<text x="600" y="698" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">grey-barred tail fan</text></g><g><rect x="810" y="430" width="360" height="280" rx="24" fill="#f7f3ea" stroke="#26364a" stroke-width="3"/>
+<circle cx="990" cy="535" r="62" fill="#6b8fa8" stroke="#26364a" stroke-width="3"/>
+<circle cx="965" cy="522" r="13" fill="#222"/><circle cx="1015" cy="522" r="13" fill="#222"/>
+<polygon points="978,542 1002,542 990,562" fill="#e08a3c"/>
+<text x="990" y="635" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#26364a">6. SCARF + FINISH</text>
+<text x="990" y="670" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">blue, 60 sts x 4 rows</text>
+<text x="990" y="698" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">~19 cm finished</text></g></svg>
