@@ -203,3 +203,15 @@ footer h4{margin:0;font-family:"Baloo 2";color:var(--ink);font-size:1.05rem}
 .compare-table thead th{background:var(--surface);font-weight:800}
 .compare-table tbody th{font-weight:800;white-space:nowrap}
 .compare-table tbody tr:last-child th,.compare-table tbody tr:last-child td{border-bottom:none}
+
+/* Lucky Loops newsletter (Kit) */
+.newsletter{margin-top:36px;margin-bottom:36px}
+.newsletter-card{background:var(--surface);border:3px dashed var(--pink);border-radius:24px;
+  padding:clamp(18px,4vw,32px);max-width:720px;margin:0 auto;box-shadow:var(--shadow);
+  box-sizing:border-box;overflow:hidden}
+.newsletter-card .formkit-form{margin:0 auto;max-width:100%;box-sizing:border-box}
+.newsletter-card input,.newsletter-card button{max-width:100%;box-sizing:border-box}
+.newsletter-privacy{margin:14px auto 0;max-width:34em;text-align:center;color:var(--muted);font-size:.92rem}
+.newsletter-privacy a{color:var(--pink);font-weight:800}
+@media (max-width:560px){.newsletter{margin-top:26px;margin-bottom:26px}
+  .newsletter-card{border-radius:20px;padding:16px 12px}}
