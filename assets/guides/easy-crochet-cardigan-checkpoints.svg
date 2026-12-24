@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f3ead9"/>
+<text x="600" y="62" text-anchor="middle" font-family="sans-serif" font-size="38" font-weight="bold" fill="#5e4632">Easy Cardigan — checkpoints S (M, L, XL) (original diagram, not a photo)</text>
+<g><rect x="30" y="110" width="360" height="280" rx="24" fill="#faf5ec" stroke="#5e4632" stroke-width="3"/>
+<rect x="135" y="145" width="150" height="140" rx="14" fill="#e8dcc8" stroke="#5e4632" stroke-width="3"/>
+<path d="M135 180 h150 M135 215 h150 M135 250 h150" stroke="#5e4632" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="210" y="325" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#5e4632">1. BACK PANEL</text>
+<text x="210" y="358" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#444">80 (88, 96, 104) sts</text>
+<text x="210" y="384" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#444">70 (72, 74, 77) rows</text></g><g><rect x="420" y="110" width="360" height="280" rx="24" fill="#faf5ec" stroke="#5e4632" stroke-width="3"/>
+<rect x="525" y="145" width="150" height="140" rx="14" fill="#e8dcc8" stroke="#5e4632" stroke-width="3"/>
+<path d="M525 180 h150 M525 215 h150 M525 250 h150" stroke="#5e4632" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="600" y="325" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#5e4632">2. FRONTS x2</text>
+<text x="600" y="358" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#444">40 (44, 48, 52) sts</text>
+<text x="600" y="384" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#444">same rows as back</text></g><g><rect x="810" y="110" width="360" height="280" rx="24" fill="#faf5ec" stroke="#5e4632" stroke-width="3"/>
+<rect x="915" y="145" width="150" height="140" rx="14" fill="#dcc7a8" stroke="#5e4632" stroke-width="3"/>
+<path d="M915 180 h150 M915 215 h150 M915 250 h150" stroke="#5e4632" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="990" y="325" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#5e4632">3. SLEEVES x2</text>
+<text x="990" y="358" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#444">cuff 40 (40, 44, 44) sts</text>
+<text x="990" y="384" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#444">to 68 (72, 76, 80) sts</text></g><g><rect x="30" y="430" width="360" height="280" rx="24" fill="#faf5ec" stroke="#5e4632" stroke-width="3"/>
+<rect x="135" y="465" width="150" height="140" rx="14" fill="#dcc7a8" stroke="#5e4632" stroke-width="3"/>
+<path d="M135 500 h150 M135 535 h150 M135 570 h150" stroke="#5e4632" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="210" y="645" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#5e4632">4. SHOULDERS</text>
+<text x="210" y="678" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#444">seam 28 (32, 36, 40) sts</text>
+<text x="210" y="704" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#444">neck gap 24 sts</text></g><g><rect x="420" y="430" width="360" height="280" rx="24" fill="#faf5ec" stroke="#5e4632" stroke-width="3"/>
+<rect x="525" y="465" width="150" height="140" rx="14" fill="#c9a87c" stroke="#5e4632" stroke-width="3"/>
+<path d="M525 500 h150 M525 535 h150 M525 570 h150" stroke="#5e4632" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="600" y="645" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#5e4632">5. BUTTON BANDS</text>
+<text x="600" y="678" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#444">93 (96, 99, 103) sts x 5 rows</text>
+<text x="600" y="704" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#444">5 buttonholes, 20 mm buttons</text></g><g><rect x="810" y="430" width="360" height="280" rx="24" fill="#faf5ec" stroke="#5e4632" stroke-width="3"/>
+<rect x="915" y="465" width="150" height="140" rx="14" fill="#b98d5e" stroke="#5e4632" stroke-width="3"/>
+<path d="M915 500 h150 M915 535 h150 M915 570 h150" stroke="#5e4632" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="990" y="645" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#5e4632">6. FINISH</text>
+<text x="990" y="678" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#444">neck 48 sts, block flat</text>
+<text x="990" y="704" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#444">chest 100–130 cm</text></g></svg>

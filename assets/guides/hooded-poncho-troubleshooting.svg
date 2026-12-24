@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f7ecec"/>
+<text x="600" y="68" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#4a0a14">Hooded Poncho — fix it fast (original diagram, not a photo)</text>
+<g><rect x="40" y="120" width="1120" height="88" rx="18" fill="#ffffff" stroke="#a31621" stroke-width="3"/>
+<text x="70" y="158" font-family="sans-serif" font-size="28" font-weight="bold" fill="#4a0a14">Neck will not go over head</text>
+<text x="70" y="192" font-family="sans-serif" font-size="23" fill="#444">Fix: Check 42-st neck each side; block neck edge wider, do not sew shoulders past 28 sts.</text></g><g><rect x="40" y="228" width="1120" height="88" rx="18" fill="#ffffff" stroke="#a31621" stroke-width="3"/>
+<text x="70" y="266" font-family="sans-serif" font-size="28" font-weight="bold" fill="#4a0a14">Panels different widths</text>
+<text x="70" y="300" font-family="sans-serif" font-size="23" fill="#444">Fix: Count after every inc row (rows 4, 8, 12...); both panels must hit 126 at row 56.</text></g><g><rect x="40" y="336" width="1120" height="88" rx="18" fill="#ffffff" stroke="#a31621" stroke-width="3"/>
+<text x="70" y="374" font-family="sans-serif" font-size="28" font-weight="bold" fill="#4a0a14">Stripes wavy / uneven</text>
+<text x="70" y="408" font-family="sans-serif" font-size="23" fill="#444">Fix: Stripes sit on plain rows 61 + 63 at 126 sts; keep tension even, block before seaming.</text></g><g><rect x="40" y="444" width="1120" height="88" rx="18" fill="#ffffff" stroke="#a31621" stroke-width="3"/>
+<text x="70" y="482" font-family="sans-serif" font-size="28" font-weight="bold" fill="#4a0a14">Hood too tight / shallow</text>
+<text x="70" y="516" font-family="sans-serif" font-size="23" fill="#444">Fix: Hood is 60cm base x 36cm tall; add 2 plain rows before shaping for a deeper hood.</text></g><g><rect x="40" y="552" width="1120" height="88" rx="18" fill="#ffffff" stroke="#a31621" stroke-width="3"/>
+<text x="70" y="590" font-family="sans-serif" font-size="28" font-weight="bold" fill="#4a0a14">Arm opening gapes</text>
+<text x="70" y="624" font-family="sans-serif" font-size="23" fill="#444">Fix: Sew side seam 5 rows higher, or use the optional arm-slit version (slit rows 14-35).</text></g><g><rect x="40" y="660" width="1120" height="88" rx="18" fill="#ffffff" stroke="#a31621" stroke-width="3"/>
+<text x="70" y="698" font-family="sans-serif" font-size="28" font-weight="bold" fill="#4a0a14">Hem curls or flares</text>
+<text x="70" y="732" font-family="sans-serif" font-size="23" fill="#444">Fix: Picot border + blocking fixes curl; flare means gauge looser than 14 sts/10cm.</text></g></svg>

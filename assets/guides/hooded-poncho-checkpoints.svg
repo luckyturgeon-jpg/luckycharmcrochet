@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f7ecec"/>
+<text x="600" y="62" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#4a0a14">Hooded Poncho — checkpoints (original diagram, not a photo)</text>
+<g><rect x="30" y="110" width="360" height="280" rx="24" fill="#fdf6ec" stroke="#4a0a14" stroke-width="3"/>
+<path d="M210,138 L292,260 L128,260 Z" fill="#a31621" stroke="#4a0a14" stroke-width="3"/>
+<circle cx="210" cy="168" r="26" fill="#f5ead6" stroke="#4a0a14" stroke-width="3"/>
+<text x="210" y="315" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#4a0a14">1. PANELS x2</text>
+<text x="210" y="350" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">98 -> 126 sts, 68 rows</text>
+<text x="210" y="378" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">70cm top, 90cm hem</text></g><g><rect x="420" y="110" width="360" height="280" rx="24" fill="#fdf6ec" stroke="#4a0a14" stroke-width="3"/>
+<path d="M600,138 L682,260 L518,260 Z" fill="#f5ead6" stroke="#4a0a14" stroke-width="3"/>
+<circle cx="600" cy="168" r="26" fill="#f5ead6" stroke="#4a0a14" stroke-width="3"/>
+<text x="600" y="315" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#4a0a14">2. CREAM STRIPES</text>
+<text x="600" y="350" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">rows 61 + 63</text>
+<text x="600" y="378" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">5 red rows to hem</text></g><g><rect x="810" y="110" width="360" height="280" rx="24" fill="#fdf6ec" stroke="#4a0a14" stroke-width="3"/>
+<path d="M990,138 L1072,260 L908,260 Z" fill="#a31621" stroke="#4a0a14" stroke-width="3"/>
+<circle cx="990" cy="168" r="26" fill="#f5ead6" stroke="#4a0a14" stroke-width="3"/>
+<text x="990" y="315" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#4a0a14">3. SHOULDERS</text>
+<text x="990" y="350" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">sew 28 sts each side</text>
+<text x="990" y="378" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">42-st neck front + back</text></g><g><rect x="30" y="430" width="360" height="280" rx="24" fill="#fdf6ec" stroke="#4a0a14" stroke-width="3"/>
+<path d="M210,458 L292,580 L128,580 Z" fill="#7a1220" stroke="#4a0a14" stroke-width="3"/>
+<circle cx="210" cy="488" r="26" fill="#f5ead6" stroke="#4a0a14" stroke-width="3"/>
+<text x="210" y="635" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#4a0a14">4. SIDE SEAMS</text>
+<text x="210" y="670" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">sew bottom 35 rows</text>
+<text x="210" y="698" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">30cm arm opening</text></g><g><rect x="420" y="430" width="360" height="280" rx="24" fill="#fdf6ec" stroke="#4a0a14" stroke-width="3"/>
+<path d="M600,458 L682,580 L518,580 Z" fill="#a31621" stroke="#4a0a14" stroke-width="3"/>
+<circle cx="600" cy="488" r="26" fill="#f5ead6" stroke="#4a0a14" stroke-width="3"/>
+<text x="600" y="635" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#4a0a14">5. HOOD</text>
+<text x="600" y="670" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">84 sts x 40 rows</text>
+<text x="600" y="698" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">fold, seam top 39 sts</text></g><g><rect x="810" y="430" width="360" height="280" rx="24" fill="#fdf6ec" stroke="#4a0a14" stroke-width="3"/>
+<path d="M990,458 L1072,580 L908,580 Z" fill="#f5ead6" stroke="#4a0a14" stroke-width="3"/>
+<circle cx="990" cy="488" r="26" fill="#f5ead6" stroke="#4a0a14" stroke-width="3"/>
+<text x="990" y="635" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#4a0a14">6. EDGING + TASSELS</text>
+<text x="990" y="670" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">252-sc hem, picots</text>
+<text x="990" y="698" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#444">cream cord + 2 tassels</text></g></svg>
