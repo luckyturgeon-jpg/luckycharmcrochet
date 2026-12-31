@@ -1,0 +1,24 @@
+name: unzip-thumbs-temp
+"on": workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip crochet thumbs
+        run: |
+          set -e
+          unzip -o crochet-thumbs.zip
+          mkdir -p assets/thumbs
+          cp crochet-blog-hosting-v2/assets/thumbs/*.webp assets/thumbs/
+          count=$(ls assets/thumbs/*.webp | wc -l)
+          echo "thumbs count $count"
+          test "$count" -eq 104
+          rm -rf crochet-blog-hosting-v2 crochet-thumbs.zip .github/workflows/unzip-thumbs-temp.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add homepage compression thumbs (104)"
+          git push
